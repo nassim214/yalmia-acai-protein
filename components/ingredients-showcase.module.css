@@ -1,0 +1,79 @@
+.section{position:relative;isolation:isolate;overflow:hidden;background:#f8f9fc;color:#24113d;padding:88px 24px}.ambient{position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 76% 48%,rgba(191,166,226,.23),transparent 34%),radial-gradient(circle at 5% 8%,#fff 0,transparent 35%)}.layout{width:min(1440px,100%);min-height:690px;margin:auto;display:grid;grid-template-columns:45% 55%;direction:ltr;align-items:center}.copy{padding:24px 5% 24px 2%;opacity:1;transform:none}.visible .copy{opacity:1;transform:none}.eyebrow{margin:0;color:#8460ad;font-size:12px;font-weight:700;letter-spacing:.18em}.heading{margin:18px 0 0;font-size:clamp(34px,4vw,62px);line-height:1.16;font-weight:750;letter-spacing:-.035em}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:46px}.card{min-height:198px;padding:24px;border:1px solid rgba(112,79,150,.05);border-radius:20px;background:rgba(255,255,255,.91);box-shadow:0 18px 48px rgba(62,38,91,.075);}.icon{display:block;width:34px;height:34px;color:#bc8bf0}.icon svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.card h3{margin:24px 0 0;font-size:22px;line-height:1.2}.card p{margin:10px 0 0;color:#5c4a70;font-size:15px;line-height:1.9}.visual{position:relative;min-width:0;height:690px;opacity:1;transform:none}.visible .visual{opacity:1;transform:none}.circle{position:absolute;width:76%;aspect-ratio:1;left:52%;top:46%;transform:translate(-50%,-50%);border-radius:50%;background:linear-gradient(145deg,#e8e1f4,#b9a7d7);box-shadow:inset 30px 20px 70px rgba(255,255,255,.55),0 35px 90px rgba(79,50,116,.12)}.leaf{position:absolute;z-index:1;width:12%;height:50%;bottom:13%;border-radius:100% 0 100% 0;background:linear-gradient(90deg,#3d1d62,#a77dd0 60%,#5a317e);filter:blur(1px);transform-origin:bottom center;opacity:.72}.leafOne{right:3%;transform:rotate(35deg)}.leafTwo{right:14%;height:42%;transform:rotate(17deg)}.leafThree{left:8%;height:34%;transform:rotate(-35deg)}.product{position:absolute;z-index:5;left:50%;top:45%;width:96%;transform:translate3d(-50%,-50%,0)}.product img{display:block;width:100%;height:auto;filter:drop-shadow(0 30px 24px rgba(42,23,58,.19))}.podiumShadow{position:absolute;z-index:2;left:52%;bottom:5%;width:65%;height:8%;transform:translateX(-50%);border-radius:50%;background:rgba(46,27,67,.18);filter:blur(18px)}.podium{position:absolute;z-index:3;left:52%;bottom:7%;width:66%;height:12%;transform:translateX(-50%);border-radius:50%;background:linear-gradient(180deg,#fff,#eee9f9);box-shadow:inset 0 -12px 18px rgba(130,101,171,.13),0 18px 28px rgba(72,49,104,.16)}.podium span{position:absolute;inset:0 0 42%;border-radius:50%;background:#fff;box-shadow:inset 0 2px 8px rgba(118,85,157,.09)}.berry{position:absolute;z-index:6;border-radius:50%;background:radial-gradient(circle at 32% 25%,#a98cc5 0 5%,#4d296d 17%,#190c29 68%,#08040d 100%);box-shadow:inset -5px -6px 9px #07030b,0 12px 20px rgba(30,12,44,.22)}.berry:after{content:"";position:absolute;width:18%;height:10%;left:40%;top:6%;border-radius:50%;background:#c5a4d4}.berryOne{width:38px;height:38px;left:10%;top:29%}.berryTwo{width:26px;height:26px;right:8%;top:23%}.berryThree{width:32px;height:32px;right:4%;bottom:21%}.bubble{position:absolute;z-index:6;border:1px solid rgba(255,255,255,.9);border-radius:50%;background:radial-gradient(circle at 35% 28%,rgba(255,255,255,.85),rgba(184,143,226,.12) 55%,rgba(118,72,172,.22));box-shadow:inset 0 0 12px rgba(255,255,255,.75)}.bubbleOne{width:54px;height:54px;right:4%;top:8%}.bubbleTwo{width:20px;height:20px;left:12%;top:14%}.bubbleThree{width:31px;height:31px;right:20%;bottom:17%}.particle{position:absolute;z-index:6;width:5px;height:5px;border-radius:50%;background:#b286dc;box-shadow:0 0 10px #9e6dcd}.particleOne{left:21%;top:23%}.particleTwo{right:14%;top:44%}
+@media(max-width:900px){.section{padding:64px 14px}.layout{min-height:570px;grid-template-columns:47% 53%}.copy{padding:12px 3% 12px 0}.heading{font-size:clamp(26px,4.4vw,42px)}.cards{gap:10px;margin-top:30px}.card{min-height:154px;padding:16px}.card h3{margin-top:15px;font-size:17px}.card p{font-size:12px;line-height:1.65}.icon{width:27px;height:27px}.visual{height:570px}.product{width:108%}.circle{width:88%}}
+@media(max-width:600px){.section{padding:42px 8px}.layout{min-height:460px;grid-template-columns:52% 48%}.copy{padding:6px 5px 6px 0}.eyebrow{font-size:8px}.heading{margin-top:9px;font-size:clamp(19px,6.3vw,28px);line-height:1.18}.cards{gap:6px;margin-top:18px}.card{min-height:126px;padding:10px;border-radius:14px}.icon{width:20px;height:20px}.card h3{margin-top:9px;font-size:13px}.card p{margin-top:5px;font-size:9px;line-height:1.55}.visual{height:450px}.circle{width:112%;left:55%}.product{width:152%;left:54%;top:47%}.podium,.podiumShadow{left:55%;width:92%}.berryOne{left:1%;top:22%}.berryTwo{right:0}.leafOne{right:-9%;width:18%}.leafTwo{right:4%;width:17%}.bubbleOne{width:32px;height:32px;right:-3%}}
+@media(prefers-reduced-motion:reduce){.product,.berry,.bubble,.leaf{animation:none}.copy,.visual,.card{transition:none}}/* responsive-balance-v2 */
+@media (min-width: 901px){
+  .section{padding:96px 32px}
+  .layout{width:min(1380px,100%);min-height:760px;grid-template-columns:45% 55%}
+  .copy{padding:20px 5% 20px 0}
+  .heading{max-width:620px;font-size:clamp(46px,4.25vw,66px)}
+  .cards{gap:20px;margin-top:50px}
+  .card{min-height:220px;padding:28px}
+  .card h3{font-size:23px}
+  .card p{font-size:16px}
+  .visual{height:760px}
+  .product{width:108%;top:46%}
+  .circle{width:78%;top:47%}
+  .podium{bottom:5%;width:70%}
+  .podiumShadow{bottom:3%;width:68%}
+  .leafOne{right:8%}.leafTwo{right:18%}.leafThree{left:12%}
+}
+@media (max-width: 900px){
+  .section{padding:56px 18px 64px}
+  .layout{display:grid;grid-template-columns:1fr;grid-template-rows:auto auto 390px auto;min-height:0;gap:0}
+  .copy{display:contents}
+  .eyebrow{grid-row:1;text-align:center;font-size:10px;letter-spacing:.16em}
+  .heading{grid-row:2;margin:10px auto 0;max-width:330px;text-align:center;font-size:31px;line-height:1.18}
+  .visual{grid-row:3;width:100%;height:390px;margin-top:8px}
+  .circle{width:78%;left:50%;top:49%}
+  .product{width:112%;left:50%;top:49%}
+  .podium{left:50%;bottom:3%;width:72%;height:12%}
+  .podiumShadow{left:50%;bottom:1%;width:70%}
+  .leafOne{right:4%;width:13%;height:42%}.leafTwo{right:15%;width:12%}.leafThree{left:7%;width:12%}
+  .berryOne{left:8%;top:28%}.berryTwo{right:8%;top:22%}.berryThree{right:7%;bottom:18%}
+  .bubbleOne{right:7%;top:8%}
+  .cards{grid-row:4;width:100%;gap:10px;margin-top:28px}
+  .card{min-height:150px;padding:16px;border-radius:18px}
+  .icon{width:26px;height:26px}
+  .card h3{margin-top:14px;font-size:17px}
+  .card p{margin-top:7px;font-size:12px;line-height:1.65}
+}
+@media (max-width:600px){.product{width:142%}.visual{height:390px}.circle{width:78%}}
+/* composition-v3 */
+.circle{z-index:1}
+.leaf{z-index:0;opacity:.34;filter:blur(2px)}
+@media (min-width:901px){
+  .section{padding:82px 32px 88px}
+  .layout{width:min(1320px,100%);min-height:760px;grid-template-columns:46% 54%;column-gap:26px}
+  .copy{padding:12px 3% 12px 0}
+  .eyebrow{font-size:13px}
+  .heading{max-width:580px;margin-top:16px;font-size:clamp(46px,4vw,62px);line-height:1.12}
+  .cards{max-width:570px;gap:18px;margin-top:42px}
+  .card{min-height:216px;padding:27px}
+  .visual{height:760px}
+  .circle{width:76%;left:50%;top:45%}
+  .product{width:122%;left:49%;top:48%}
+  .podium{left:50%;bottom:4%;width:68%;height:11%}
+  .podiumShadow{left:50%;bottom:2%;width:65%}
+  .leafOne{right:7%;bottom:14%;width:9%;height:39%}
+  .leafTwo{right:18%;bottom:13%;width:8%;height:34%}
+  .leafThree{left:8%;bottom:13%;width:8%;height:31%}
+  .berryOne{left:9%;top:31%}.berryTwo{right:10%;top:25%}.berryThree{right:7%;bottom:22%}
+}
+@media (min-width:601px) and (max-width:900px){
+  .section{padding:64px 28px 70px}
+  .layout{grid-template-rows:auto auto 430px auto}
+  .heading{font-size:42px}
+  .visual{height:430px}
+  .product{width:104%;top:50%}
+  .circle{width:64%;top:48%}
+  .cards{max-width:680px;margin-inline:auto}
+}
+@media (max-width:600px){
+  .section{padding-inline:16px}
+  .heading{font-size:30px}
+  .visual{height:365px}
+  .product{width:130%;top:50%}
+  .circle{width:76%;top:48%}
+  .cards{margin-top:20px}
+}

@@ -1,0 +1,24 @@
+# Dependencies and Next.js output
+node_modules/
+.next/
+out/
+build/
+dist/
+.vercel/
+.turbo/
+coverage/
+*.tsbuildinfo
+
+# Local secrets and environment overrides
+.env*
+!.env.example
+
+# Local generated logs and caches
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Source videos are not used by the app; deployable copies are in public/videos/
+/video-originals/
