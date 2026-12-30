@@ -31,7 +31,7 @@ export async function submitLead(_previousState: LeadState, formData: FormData):
   try {
     const { PrismaClient } = await Function("return import('@prisma/client')")();
     const prisma = new PrismaClient();
-    await prisma.lead.create({ data: { ...parsed.data, source: "moncef-brasil-pro-landing" } });
+    await prisma.lead.create({ data: { ...parsed.data, source: "yalmia-landing" } });
     await prisma.$disconnect();
     return { ok: true, message: "تم استلام طلبك وسنتواصل معك لتأكيده." };
   } catch {

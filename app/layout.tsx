@@ -23,12 +23,12 @@ const alexandria = Alexandria({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://delavu-acai-protein.example"),
-  title: "Moncef Brasil Pro | منتجات احترافية للعناية بالشعر",
+  title: "YALMIA | منتجات احترافية للعناية بالشعر",
   description:
-    "Moncef Brasil Pro، متجر متخصص في المنتجات الاحترافية للعناية بالشعر. اكتشفي De La Vu Açaí Protein بحجمي 120ml و1L.",
-  keywords: ["Moncef Brasil Pro", "moncef_brasil_pro", "De La Vu", "Açaí", "بروتين الشعر", "تنعيم الشعر", "كيراتين", "منتج شعر", "1000ml"],
+    "YALMIA، متجر متخصص في المنتجات الاحترافية للعناية بالشعر. اكتشفي De La Vu Açaí Protein بحجمي 120ml و1L.",
+  keywords: ["YALMIA", "De La Vu", "Açaí", "بروتين الشعر", "تنعيم الشعر", "كيراتين", "منتج شعر", "1000ml"],
   openGraph: {
-    title: "Moncef Brasil Pro | De La Vu Açaí Protein",
+    title: "YALMIA | De La Vu Açaí Protein",
     description: "بروتين احترافي للشعر بخلاصة الأساي، البروتين والكيراتين.",
     type: "website",
     locale: "ar_MA",

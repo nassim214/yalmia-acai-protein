@@ -67,7 +67,7 @@ export function LandingExperience() {
 
       <header className="fixed inset-x-0 top-0 z-40 border-b border-black/10 bg-white/90 backdrop-blur-xl">
         <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
-          <a href="#hero" className="font-display text-lg font-semibold tracking-normal">Moncef Brasil Pro</a>
+          <a href="#hero" className="font-display text-lg font-semibold tracking-normal">YALMIA</a>
           <div className="hidden items-center gap-7 text-sm text-black/55 md:flex">
             <a href="#benefits">الفوائد</a>
             <a href="#formula">التركيبة</a>
@@ -107,13 +107,13 @@ export function LandingExperience() {
           </Reveal>
 
           <Reveal className="flex justify-center">
-            <div className="relative w-full max-w-[430px] overflow-hidden rounded-[2rem] bg-[#f7fafc] shadow-[0_24px_70px_rgba(65,49,91,.10)]">
+            <div className="relative w-full max-w-[430px] overflow-hidden rounded-[2rem] bg-[#f3eee6] shadow-[0_24px_70px_rgba(65,49,91,.10)]">
               <Image
-                src="/images/acai-duo-cool-v2.png"
+                src="/images/acai-duo-cool.jpg"
                 width={1024}
                 height={1536}
                 alt="De La Vu Açaí Amazon Fruits 1000ml and 120ml"
-                className="h-[520px] w-full object-cover object-[center_42%] sm:h-[600px]"
+                className="h-[520px] w-full object-cover object-center sm:h-[600px]"
                 sizes="(max-width: 640px) 92vw, 430px"
               />
             </div>
@@ -197,11 +197,11 @@ export function LandingExperience() {
 
       <footer className="border-t border-white/10 bg-[#102a3a] px-5 pb-28 pt-14 text-white lg:pb-14">
         <div className="mx-auto grid max-w-6xl gap-10 md:grid-cols-3">
-          <div><p className="font-display text-2xl font-semibold">Moncef Brasil Pro</p><p className="mt-4 max-w-sm text-sm leading-7 text-white/60">منتجات احترافية للعناية بالشعر، مع تأكيد الطلب هاتفياً والدفع عند الاستلام.</p></div>
+          <div><p className="font-display text-2xl font-semibold">YALMIA</p><p className="mt-4 max-w-sm text-sm leading-7 text-white/60">منتجات احترافية للعناية بالشعر، مع تأكيد الطلب هاتفياً والدفع عند الاستلام.</p></div>
           <div><p className="font-bold">معلومات الطلب</p><ul className="mt-4 space-y-3 text-sm text-white/65"><li>التوصيل خلال 24–48 ساعة حسب المدينة</li><li>مصاريف التوصيل كتتأكد مع الطلب</li><li>الدفع نقداً عند الاستلام</li></ul></div>
-          <div><p className="font-bold">تابعنا</p><div className="mt-4 flex gap-3"><a href="https://www.instagram.com/moncef_brasil_pro/" target="_blank" rel="noreferrer" aria-label="Moncef Brasil Pro على Instagram" className="flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-white/5 transition hover:bg-white/10"><Instagram className="h-5 w-5" /></a><a href="https://www.facebook.com/moncef_brasil_pro" target="_blank" rel="noreferrer" aria-label="Moncef Brasil Pro على Facebook" className="flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-white/5 transition hover:bg-white/10"><Facebook className="h-5 w-5" /></a></div></div>
+          <div><p className="font-bold">تابعنا</p><div className="mt-4 flex gap-3"><a href="https://www.instagram.com/moncef_brasil_pro/" target="_blank" rel="noreferrer" aria-label="YALMIA على Instagram" className="flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-white/5 transition hover:bg-white/10"><Instagram className="h-5 w-5" /></a><a href="https://www.facebook.com/moncef_brasil_pro" target="_blank" rel="noreferrer" aria-label="YALMIA على Facebook" className="flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-white/5 transition hover:bg-white/10"><Facebook className="h-5 w-5" /></a></div></div>
         </div>
-        <div className="mx-auto mt-10 max-w-6xl border-t border-white/10 pt-6 text-xs text-white/40">© 2026 Moncef Brasil Pro. جميع الحقوق محفوظة.</div>
+        <div className="mx-auto mt-10 max-w-6xl border-t border-white/10 pt-6 text-xs text-white/40">© 2026 YALMIA. جميع الحقوق محفوظة.</div>
       </footer>
       <a href="https://wa.me/212645520062?text=Salam%2C%20bghit%20n3ref%20kter%203la%20De%20La%20Vu%20Acai." target="_blank" rel="noreferrer" aria-label="تواصل معنا عبر WhatsApp" className="group fixed bottom-24 left-4 z-[60] flex h-16 w-16 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_14px_38px_rgba(37,211,102,.42)] transition duration-300 hover:-translate-y-1 hover:scale-105 hover:bg-[#20bd5a] focus:outline-none focus:ring-4 focus:ring-[#25D366]/30 lg:bottom-6 lg:left-6">
         <span className="absolute inset-0 -z-10 animate-ping rounded-full bg-[#25D366]/25 [animation-duration:2.2s]" />

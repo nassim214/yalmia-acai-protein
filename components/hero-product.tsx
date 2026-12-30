@@ -35,7 +35,7 @@ export function HeroProduct() {
         </div>
         <div className={styles.visual}>
           <Image
-            src="/images/acai-luxury-composition.png"
+            src="/images/acai-luxury-composition.jpg"
             alt="De La Vu Açaí Amazon Fruits professional hair treatment"
             width={1024}
             height={1536}

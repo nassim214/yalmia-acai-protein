@@ -7,10 +7,10 @@ import { Button } from "@/components/ui/button";
 import { productOptions, type ProductSizeId } from "@/components/product-options";
 
 const gallery = [
-  { src: "/images/product-bottle.svg", alt: "De La Vu Açaí Professional Hair Protein 1000ml", product: true },
-  { src: "/images/acai-campaign.png", alt: "Luxury açaí hair care campaign" },
-  { src: "/images/hair-shine.png", alt: "Glossy hydrated hair with açaí serum" },
-  { src: "/images/protein-texture.svg", alt: "Professional hair protein texture" }
+  { src: "/images/product-bottle-1l.webp", alt: "De La Vu Açaí Professional Hair Protein 1000ml", product: true },
+  { src: "/images/product-sachet-120ml.jpg", alt: "De La Vu Açaí Amazon Fruits 120ml sachet" },
+  { src: "/images/acai-campaign.jpg", alt: "Luxury açaí hair care campaign" },
+  { src: "/images/acai-duo-cool.jpg", alt: "De La Vu Açaí 1000ml bottle and 120ml sachet" }
 ];
 
 const benefits = [
@@ -37,7 +37,10 @@ export function ProductShowcase({ selectedSize, onSelectSize }: { selectedSize: 
   const [quantity, setQuantity] = useState(1);
   const [added, setAdded] = useState(false);
   const selectedProduct = productOptions[selectedSize];
-  const dynamicGallery = [{ src: selectedProduct.image, alt: `De La Vu Açaí ${selectedProduct.label}`, product: true }, ...gallery.slice(1)];
+  const dynamicGallery = [
+    { src: selectedProduct.image, alt: `De La Vu Açaí ${selectedProduct.label}`, product: selectedSize === "1000ml" },
+    ...gallery.filter((item) => item.src !== selectedProduct.image)
+  ];
   const dynamicDetails = [["الوصف", `De La Vu Açaí Protein عناية احترافية بحجم ${selectedProduct.label}. ${selectedProduct.description} تساعد على تنعيم الشعر، تقليل الهيشان واستعادة اللمعان.`], ...details.slice(1)];
   const selectSize = (size: ProductSizeId) => { setActive(0); onSelectSize(size); };
 
@@ -58,7 +61,7 @@ export function ProductShowcase({ selectedSize, onSelectSize }: { selectedSize: 
                 {dynamicGallery.map((item, index) => (
                   <button key={item.src} type="button" onClick={() => setActive(index)} aria-label={'عرض الصورة ' + (index + 1)} aria-pressed={active === index}
                     className={'relative h-[78px] w-[72px] shrink-0 overflow-hidden rounded-2xl border bg-white transition duration-300 md:h-[96px] md:w-[96px] ' + (active === index ? "border-[#6ea2bf] shadow-[0_10px_30px_rgba(74,49,30,.14)]" : "border-black/10 opacity-70 hover:opacity-100")}>
-                    <Image src={item.src} alt="" fill sizes="92px" className="object-cover" />
+                    <Image src={item.src} alt="" fill sizes="92px" className={item.product ? "object-contain p-2" : "object-cover"} />
                   </button>
                 ))}
               </div>
@@ -68,7 +71,7 @@ export function ProductShowcase({ selectedSize, onSelectSize }: { selectedSize: 
                 {dynamicGallery.map((item, index) => (
                   <div key={item.src} className={'absolute inset-0 transition-all duration-700 ease-out ' + (active === index ? "scale-100 opacity-100" : "pointer-events-none scale-[1.02] opacity-0")}>
                     <Image src={item.src} alt={item.alt} fill priority={index === 0} sizes="(max-width: 1024px) 100vw, 55vw"
-                      className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.045]" />
+                      className={'transition-transform duration-700 ease-out group-hover:scale-[1.045] ' + (item.product ? "object-contain p-12 md:p-20" : "object-cover")} />
                   </div>
                 ))}
                 <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-black/10 to-transparent" />

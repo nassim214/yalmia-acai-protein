@@ -41,13 +41,9 @@ export function IngredientsShowcase() {
           </div>
         </div>
         <div className={styles.visual} aria-label="De La Vu Açaí 120ml">
-          <div className={styles.circle} />
-          <div className={`${styles.leaf} ${styles.leafOne}`} /><div className={`${styles.leaf} ${styles.leafTwo}`} /><div className={`${styles.leaf} ${styles.leafThree}`} />
-          <span className={`${styles.bubble} ${styles.bubbleOne}`} /><span className={`${styles.bubble} ${styles.bubbleTwo}`} /><span className={`${styles.bubble} ${styles.bubbleThree}`} />
-          <span className={`${styles.berry} ${styles.berryOne}`} /><span className={`${styles.berry} ${styles.berryTwo}`} /><span className={`${styles.berry} ${styles.berryThree}`} />
-          <span className={`${styles.particle} ${styles.particleOne}`} /><span className={`${styles.particle} ${styles.particleTwo}`} />
-          <div className={styles.podiumShadow} /><div className={styles.podium}><span /></div>
-          <div className={styles.product}><Image src="/images/acai-120ml-transparent.png" alt="De La Vu Açaí Amazon Fruits 120ml" width={1536} height={1024} sizes="(max-width: 700px) 52vw, 52vw" loading="lazy" /></div>
+          <div className={styles.product}>
+            <Image src="/images/product-sachet-120ml.jpg" alt="De La Vu Açaí Amazon Fruits 120ml" fill sizes="(max-width: 700px) 92vw, 52vw" loading="lazy" />
+          </div>
         </div>
       </div>
     </section>

@@ -35,10 +35,10 @@
   .section{padding:38px 28px 42px}
   .layout{min-height:640px}
   .visual{height:640px;align-self:center;overflow:hidden;background:radial-gradient(circle at 50% 38%,rgba(193,166,234,.22),transparent 62%)}
-  .productImage{width:auto;max-width:none;height:760px;flex:0 0 auto;object-fit:contain;object-position:center top}
+  .productImage{width:100%;max-width:none;height:760px;flex:0 0 auto;object-fit:cover;object-position:center 55%}
 }
 @media (min-width:701px) and (max-width:1050px){
   .layout{min-height:600px}
   .visual{height:600px;align-self:center;overflow:hidden}
-  .productImage{width:auto;max-width:none;height:700px;flex:0 0 auto;object-fit:contain;object-position:center top}
+  .productImage{width:100%;max-width:none;height:700px;flex:0 0 auto;object-fit:cover;object-position:center 30%}
 }

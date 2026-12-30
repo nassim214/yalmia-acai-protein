@@ -3,8 +3,8 @@ import { Check, ShoppingBag, Sparkles } from "lucide-react";
 import { productOptions, type ProductSizeId } from "@/components/product-options";
 
 const sizes = [
-  { size: "1 لتر", ml: "1000ml", title: "الحجم الاحترافي", description: "مناسب للصالونات، الاستعمال المتكرر والروتين الكامل.", image: "/images/acai-1l-poster.png", imageClass: "h-full", badge: "الأكثر طلباً", features: ["كمية احترافية", "قيمة أفضل للاستعمال المتكرر"] },
-  { size: "120ml", ml: "120ml", title: "الحجم الصغير", description: "اختيار عملي للتجربة، السفر أو الاستعمال الخفيف.", image: "/images/acai-120ml-poster.png", imageClass: "h-full", badge: "للتجربة", features: ["خفيف وسهل الحمل", "نفس التركيبة الاحترافية"] }
+  { size: "1 لتر", ml: "1000ml", title: "الحجم الاحترافي", description: "مناسب للصالونات، الاستعمال المتكرر والروتين الكامل.", image: "/images/acai-1l-poster.jpg", imageClass: "h-full", badge: "الأكثر طلباً", features: ["كمية احترافية", "قيمة أفضل للاستعمال المتكرر"] },
+  { size: "120ml", ml: "120ml", title: "الحجم الصغير", description: "اختيار عملي للتجربة، السفر أو الاستعمال الخفيف.", image: "/images/acai-120ml-poster.jpg", imageClass: "h-full", badge: "للتجربة", features: ["خفيف وسهل الحمل", "نفس التركيبة الاحترافية"] }
 ];
 
 export function SizeShowcase({ selectedSize, onSelectSize }: { selectedSize: ProductSizeId; onSelectSize: (size: ProductSizeId) => void }) {
@@ -22,11 +22,11 @@ export function SizeShowcase({ selectedSize, onSelectSize }: { selectedSize: Pro
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {sizes.map((item) => (
             <article key={item.ml} className={'group overflow-hidden rounded-[24px] border bg-[#f4f8fb] transition duration-500 hover:-translate-y-1 hover:shadow-[0_24px_70px_rgba(34,78,104,.14)] ' + (selectedSize === item.ml ? "border-[#376f92] ring-2 ring-[#8eb8cf]/25" : "border-[#17384b]/10")}>
-              <div className="relative aspect-[3/4] overflow-hidden bg-[#160921]">
+              <div className="relative aspect-[3/4] overflow-hidden bg-[#f3eee6]">
                 <span className="absolute right-5 top-5 z-10 rounded-full bg-white px-3 py-1.5 text-xs font-bold text-[#376f92] shadow-sm">{item.badge}</span>
-                <div className="absolute inset-0 flex items-end justify-center pb-5">
-                  <div className={"relative w-full transition-transform duration-700 group-hover:scale-[1.025] " + item.imageClass}>
-                    <Image src={item.image} alt={"De La Vu Açaí " + item.ml} fill sizes="(max-width: 768px) 80vw, 35vw" className="object-cover" />
+                <div className="absolute inset-0">
+                  <div className={"relative h-full w-full transition-transform duration-700 group-hover:scale-[1.025] " + item.imageClass}>
+                    <Image src={item.image} alt={"De La Vu Açaí " + item.ml} fill sizes="(max-width: 768px) 80vw, 35vw" className="object-cover object-center" />
                   </div>
                 </div>
                 <div className="absolute bottom-5 left-5 rounded-2xl border border-white/70 bg-white/85 px-4 py-3 backdrop-blur-lg">
